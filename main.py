@@ -54,4 +54,5 @@ def main():
         f.write(str(answer) + "\n")
 
 
-main()
+if __name__ == "__main__":
+    main()
